@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. Please also acknowledge NCBI Pathogen Detection as the data source."
+title: "Global Genomic Surveillance of Antimicrobial Resistance in Acinetobacter: A Python and Tableau-Based Exploratory Analysis"
+type: software
+version: "1.0.0"
+license: MIT
+authors:
+  - given-names: "Abu Hurairah Rahman"
+    family-names: "Pathan"
+repository-code: "https://github.com/Abu1997-Pathan/Acinetobacter-AMR-Surveillance"
+abstract: >-
+  Reproducible Python cleaning pipeline, independent validation scripts and an
+  interactive Tableau dashboard describing antimicrobial resistance genes,
+  carbapenemase families and laboratory susceptibility results across 63,329
+  Acinetobacter isolates from NCBI Pathogen Detection release PDG000000010.1956.
+  Exploratory portfolio study; not peer reviewed.
+keywords:
+  - Acinetobacter baumannii
+  - antimicrobial resistance
+  - carbapenemase
+  - genomic surveillance
+  - NCBI Pathogen Detection
+  - bioinformatics
+  - Tableau
+  - Python
+references:
+  - type: database
+    title: "NCBI Pathogen Detection: Acinetobacter (PDG000000010.1956)"
+    authors:
+      - name: "National Center for Biotechnology Information, U.S. National Library of Medicine"
+    url: "https://www.ncbi.nlm.nih.gov/pathogens/"
+  - type: article
+    title: "AMRFinderPlus and the Reference Gene Catalog facilitate examination of the genomic links among antimicrobial resistance, stress response, and virulence"
+    authors:
+      - family-names: "Feldgarden"
+        given-names: "Michael"
+    journal: "Scientific Reports"
+    volume: 11
+    start: 12728
+    year: 2021
+    doi: "10.1038/s41598-021-91456-0"

@@ -1,0 +1,6 @@
+# Tested with Python 3.13.18 and the versions below (December 2026).
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+tabulate==0.10.0
+matplotlib==3.11.2

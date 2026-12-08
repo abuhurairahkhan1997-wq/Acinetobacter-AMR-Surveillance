@@ -1,0 +1,32 @@
+Raw file: 63,340 rows x 67 columns
+Unique target_acc (isolate IDs): 63,340
+BioSamples with >1 entry: 22 rows -> kept latest; 11 rows removed
+Isolates after de-duplication: 63,329
+Collection date precision:
+date_precision
+year                     30910
+day                      23782
+missing                   6517
+month                     1651
+multi-year range           401
+range within one year       68
+
+Carbapenemase status:
+carbapenemase_positive
+Yes             51785
+No              11540
+Uncertain           3
+Not analysed        1
+Isolates with NCBI test count > 0: 1,231; with usable AST calls: 1,230
+AST results: {'R': 11694, 'S': 6061, 'I': 942, 'NS': 7}
+
+Output isolates table : 63,329 rows x 32 cols
+Output AMR gene table : 808,313 rows (1,092 distinct genes)
+Output AST table      : 18,704 rows (1,230 isolates, 50 antibiotics)
+
+Missing / Unknown after cleaning (% of isolates):
+  country            8.2%
+  collection_year   10.9%
+  host_group        15.3%
+  source_group      24.9%
+  epi_type          12.2%

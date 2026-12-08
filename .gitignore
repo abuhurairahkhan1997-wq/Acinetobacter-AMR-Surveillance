@@ -1,0 +1,16 @@
+# Raw NCBI file is not stored in the repository (see data/README.md)
+*.tsv
+# Unzipped AMR gene table (53 MB) - the repository stores the .zip copy
+data/clean/acinetobacter_amr_genes_long.csv
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Tableau temporary and backup files
+*.twbr
+*.tmp
+~$*
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

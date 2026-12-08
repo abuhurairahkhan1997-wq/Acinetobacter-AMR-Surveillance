@@ -1,0 +1,5 @@
+# SHA-256 checksums for files stored in this repository (verify with scripts/validate_project.py)
+ce4201c4de2e19c4ecc2ef0fa6c8c4de9c0f2a4ec9cfebb8aa83dbd1c613010c  data/clean/acinetobacter_isolates_clean.csv
+ac30546337d75cafd29a458e5835d69a5d5a1489218c5423531512b92141ac6f  data/clean/acinetobacter_ast_long.csv
+5ae36cf3522d662cf99a2326759313d1d8c8ca08a9ea83ee368df08aea3eab75  data/clean/acinetobacter_amr_genes_long.zip
+45e5e1f98f1b656afb9a087c5bdbd489f097796a1831199055b8a5f5c6d9c0c3  tableau/Acinetobacter_AMR_Surveillance.twbx
