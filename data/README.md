@@ -39,4 +39,4 @@ All three tables share the key `target_acc` (NCBI Pathogen Detection isolate acc
 - NCBI's guidance on citing Pathogen Detection asks users to record the access date, keep the archive and Pathogen Detection identifiers (BioSample, assembly, PDG/PDT), acknowledge the original submitters and cite the relevant method papers (e.g. AMRFinderPlus).
 - The cleaned tables keep `target_acc`, `biosample_acc`, `asm_acc` and `bioproject_acc` so that every row can be traced back to its submitter.
 - The cleaned tables are derived from NCBI data and are shared here for reproducibility. They are **not** relicensed under the repository's code licence.
-- The metadata contain no patient identifiers, only isolate-level fields that submitters made public, such as country, collection date, host and isolation source.
+- The tables hold only isolate-level fields that submitters made public through NCBI, such as country, collection date, host and isolation source. A keyword search of the free-text fields (27 December 2026) found no names, dates of birth or email addresses. It was not a full manual review. If you spot anything identifying, please open an issue so it can be removed.

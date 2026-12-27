@@ -6,9 +6,16 @@ data/clean/acinetobacter_amr_genes_long.csv
 __pycache__/
 *.pyc
 .venv/
+venv/
+.ipynb_checkpoints/
+# Private settings
+.env
+# Report written by the cleaning script (the stored copy is in reports/)
+data/clean/qc_report.txt
 # Tableau temporary and backup files
 *.twbr
 *.tmp
+*.bak
 ~$*
 # Operating system files
 .DS_Store

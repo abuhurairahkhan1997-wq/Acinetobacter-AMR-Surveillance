@@ -5,9 +5,9 @@ type: software
 version: "1.0.0"
 license: MIT
 authors:
-  - given-names: "Abu Hurairah Rahman"
-    family-names: "Pathan"
-repository-code: "https://github.com/Abu1997-Pathan/Acinetobacter-AMR-Surveillance"
+  - given-names: "Pathan Abu Hurairah"
+    family-names: "Rahman"
+repository-code: "https://github.com/abuhurairahkhan1997-wq/Acinetobacter-AMR-Surveillance"
 abstract: >-
   Reproducible Python cleaning pipeline, independent validation scripts and an
   interactive Tableau dashboard describing antimicrobial resistance genes,

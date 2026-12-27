@@ -44,8 +44,9 @@ Relationships (not joins) are used, so Tableau only queries the tables a sheet n
 
 ## 4. Dashboard
 
-- **Size:** fixed, 1400 × 2300 px. A phone layout (vertical scroll) is generated automatically.
-- **Layout:** title; a row of five KPI cards; the two year charts; the two Top 10 charts; the map and donut; the scatter and box plot. A right-hand panel holds the legends, how-to-use text, the data source (release `PDG000000010.1956`) and the limitations.
+- **Size:** fixed, 1400 × 2300 px. The workbook also has a phone layout with vertical scroll.
+- **Layout, top to bottom:** title and a one-line instruction; a row of five KPI cards; the two year charts; the two Top 10 charts; the map and donut; the scatter and box plot; and a footer with the data source, limitations and release (`PDG000000010.1956`).
+- **Legends:** the map's colour and size legends sit under the map. The donut's legend sits to its right.
 - **Action:** *Filter 1*. Selecting a mark on **Global Carbapenemase Distribution** or **Top 10 Countries by Isolate Count** filters every other sheet by country. Clearing the selection shows all data again.
 - **No quick-filter controls** are on the dashboard. Interaction is by click only.
 
@@ -55,3 +56,37 @@ Relationships (not joins) are used, so Tableau only queries the tables a sheet n
 2. Click Japan on the map: positivity should read 14.9%.
 3. Hover the scatter trend line: R² ≈ 0.317.
 4. Run `python scripts/validate_project.py`. If you re-export the workbook, update `data/checksums.sha256`.
+
+## 6. How to read the dashboard
+
+- Every number describes isolates that laboratories submitted to NCBI. None is a prevalence estimate for a country or for patients.
+- A country with a high positivity may simply sequence more resistant or outbreak isolates.
+- The scatter plot shows an association. It does not show that extra genes cause resistance.
+- When a country is selected, some charts can rest on very few isolates. Read the *Isolates with AST Results* card before you read the scatter plot.
+- The dashboard is not a clinical tool.
+
+## 7. Interaction checks that need Tableau
+
+These have **not** been tested. The filter settings were only read from the workbook file. Tick each one after trying it in Tableau Desktop or Tableau Public.
+
+- [ ] The workbook opens without a missing-data message.
+- [ ] Clicking Japan on the map changes the positivity card to 14.9%.
+- [ ] Clicking USA on the bar chart changes Total Isolates to 24,966.
+- [ ] Top 10 AMR Genes re-ranks for the selected country.
+- [ ] Clicking the same mark again restores 63,329 isolates.
+- [ ] Hovering over the trend line shows R² of about 0.317.
+- [ ] All five KPI numbers are fully visible and not cut off.
+
+## 8. Known presentation issues
+
+These are visible in `images/dashboard.png`. They affect appearance only; the numbers are correct. The workbook has been left unchanged.
+
+| Issue | Fix in Tableau |
+|---|---|
+| Median card shows 14.00 | On the median sheet, right-click the measure on the Marks card → **Format** → **Pane** → Numbers → **Number (Custom)** → 0 decimal places |
+| Three KPI numbers are cut off at the bottom in the preview | Make the KPI row slightly taller, or reduce the number font size |
+| Scatter plot axis title is cut off | Double-click the vertical axis and change the title to *Resistant antibiotics (%)* |
+| Donut labels are crowded and *Multiple families* has no label | Show one decimal place. Group the very small families as *Other* using a **new** group field, so the original field stays unchanged |
+| Species names wrap or are cut off in the box plot | Right-click each name → **Edit Alias**, for example *A. baumannii* |
+
+After any change, save the workbook, export a new preview, update the workbook line in `data/checksums.sha256` and run the validator again.

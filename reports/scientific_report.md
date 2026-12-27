@@ -38,7 +38,7 @@ This project shows how such a release can be turned into a validated analytical 
 
 ### 3.1 Data source and provenance
 
-The input was `PDG000000010.1956.metadata.tsv`, from NCBI Pathogen Detection (*Acinetobacter*): 61,254,656 bytes, 63,340 rows, 67 columns, SHA-256 `81dd42a0…bcbb9deb0`.
+The input was `PDG000000010.1956.metadata.tsv`, from NCBI Pathogen Detection (*Acinetobacter*): 61,254,656 bytes, 63,340 rows, 67 columns, SHA-256 `81dd42a0…fcbb9deb0`.
 
 NCBI places no restrictions of its own on the use of its molecular data, but individual submitters may claim rights [6]. Isolate, BioSample and BioProject identifiers were kept so that every record can be traced to its submitter.
 
@@ -144,7 +144,7 @@ For carbapenems specifically:
 | Imipenem | 75.1% | 6.0% |
 | Meropenem | 67.5% | 14.8% |
 
-Resistance to last-line agents was uncommon:
+Reported resistance to three last-line agents:
 
 | Antibiotic | Resistant |
 |---|---:|

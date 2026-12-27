@@ -18,10 +18,10 @@ Use the exact versions specified in `requirements.txt` to maintain reproducibili
 
 ## Option A: Check the stored results
 
-Download or clone the repository once published:
+Download or clone the repository:
 
 ```bash
-git clone https://github.com/Abu1997-Pathan/Acinetobacter-AMR-Surveillance.git
+git clone https://github.com/abuhurairahkhan1997-wq/Acinetobacter-AMR-Surveillance.git
 cd Acinetobacter-AMR-Surveillance
 ```
 
@@ -52,7 +52,7 @@ Summary: 39 PASS, 0 WARN, 0 FAIL
 
 The stored datasets, scientific results, regression statistics, workbook structure and publication file presence are checked automatically.
 
-The Windows validation was successfully completed on 8 December 2026 using Python 3.13.17.
+This was the result on Windows with Python 3.13.17 (8 December 2026) and on Linux with Python 3.13.18 (27 December 2026).
 
 Automated validation does not replace live Tableau interaction testing, scientific peer review or confirmation of third-party data redistribution rights.
 
@@ -108,7 +108,8 @@ If the underlying data are intentionally changed:
 |---|---|
 | NumPy installation fails | Use Python 3.13 and the pinned dependencies. |
 | ModuleNotFoundError | Install the dependencies from `requirements.txt` in the project environment. |
-| CSV checksum failure | Check whether the file was modified or re-saved. Restore the original repository copy if necessary. |
+| CSV checksum failure | Check whether the file was modified or re-saved, for example in Excel. Restore the original repository copy if necessary. |
+| Two CSV checksums fail straight after cloning on Windows | Git changed the line endings. The `.gitattributes` file now prevents this. If you cloned an older version, clone the repository again. |
 | Workbook checksum failure | Verify whether Tableau has re-saved the workbook. Inspect changes before updating its checksum. |
 | Raw TSV checksum failure | Confirm that the correct NCBI release was obtained. |
 | Workbook will not open | Use a compatible Tableau version. The static preview is available in `images/dashboard.png`. |

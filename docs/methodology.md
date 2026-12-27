@@ -90,5 +90,5 @@ Positivity is Yes / (Yes + No) = 51,785 / 63,325 = **81.8%**.
 
 - `scripts/expected_results.py` re-calculates every dashboard number from the CSVs.
 - `scripts/validate_project.py` checks file hashes, row counts, key uniqueness, links between tables, headline numbers, the regression and the packaged workbook.
-- Re-running the cleaning script on the raw file reproduces all three CSVs byte for byte (tested December 2026).
-- Dashboard values were compared with the Python results by inspecting the workbook XML and the cached KPI values in the workbook (63,329 isolates; 121 countries).
+- Re-running the cleaning script on the raw file reproduced all three CSVs byte for byte (tested on 8 December 2026).
+- Dashboard values were compared with the Python results by inspecting the workbook XML and the cached KPI values in the workbook (63,329 isolates; 121 countries). The dashboard itself was not click-tested as part of this comparison.

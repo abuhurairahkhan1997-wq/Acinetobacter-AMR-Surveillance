@@ -12,7 +12,7 @@
 
 4. **The positive share rises over time**, from 30.7% of isolates collected in 2005 to 91.1% in 2025 (Spearman ρ = 0.94 across 2005–2026). This is a description of submitted isolates only and may partly reflect changes in what laboratories chose to sequence.
 
-5. **Countries differ widely.** Among the 46 countries with at least 100 isolates, positivity ranges from 14.9% (Japan), 36.3% (France) and 41.8% (Spain) to above 96% (Vietnam, Greece, Nepal, Serbia).
+5. **Countries differ widely.** Among the 46 countries with at least 100 isolates, positivity ranges from 14.9% (Japan), 36.3% (France) and 41.8% (Spain) to above 96% (Vietnam, Greece, Nepal, Latvia, Serbia).
 
 6. **Common determinants include intrinsic genes.** The most frequent core determinants are ant(3'')-IIa (97.2%), the quinolone-resistance mutations gyrA_S81L (87.9%) and parC_S84L (80.0%), and blaOXA-23 (64.2%). blaOXA-66, an intrinsic OXA-51-like allele, is also in the top 10, so frequency alone does not mean acquired resistance.
 
@@ -20,9 +20,9 @@
 
 8. **Gene burden is moderately associated with phenotype** (dashboard scatter plot). In the 1,230 isolates with laboratory AST, each additional core AMR gene is associated with about 3.6 percentage points more resistant antibiotics (as a share of R + I + S results): Pearson r = 0.563, R² = 0.317, p < 0.0001. About two-thirds of the variation is not explained by gene count.
 
-9. **For carbapenems, genotype and phenotype agree well.** 75.1% of carbapenemase-positive isolates were imipenem-resistant, compared with 6.0% of negative isolates. For meropenem the figures were 67.5% and 14.8%.
+9. **For carbapenems, genotype and phenotype agree in most tested isolates, but not all.** 75.1% of carbapenemase-positive isolates were imipenem-resistant, compared with 6.0% of negative isolates. For meropenem the figures were 67.5% and 14.8%.
 
-10. **Last-line agents remain active against most tested isolates:** tigecycline 1.5% resistant, colistin 8.1% and polymyxin B 20.9%.
+10. **Reported resistance was lower for three last-line agents:** tigecycline 1.5%, colistin 8.1% and polymyxin B 20.9%. Each was tested in only 335 to 388 isolates, so these figures describe that small subset and are not treatment guidance.
 
 11. **Environmental isolates differ.** They are less often carbapenemase-positive (49.8%) than clinical source groups (76.2–91.0%).
 

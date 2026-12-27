@@ -4,7 +4,7 @@
 
 Author: **Pathan Abu Hurairah Rahman** · MSc Bioinformatics (University of Liverpool) · MSc Medical Biotechnology · BSc Biotechnology
 
-> Independent portfolio project. It is not affiliated with, sponsored by or endorsed by NCBI, the National Library of Medicine or the University of Liverpool, and it has not been peer reviewed.
+> Independent portfolio project, made alongside my SkillVersed Data Analytics and Gen AI programme (PGDA0526). It is not affiliated with, sponsored by or endorsed by NCBI, the National Library of Medicine, the University of Liverpool or SkillVersed, and it has not been peer reviewed.
 
 ---
 
@@ -28,6 +28,8 @@ All percentages describe **isolates that were sequenced and submitted to NCBI**.
 ## Dashboard
 
 ![Acinetobacter AMR Surveillance Dashboard](images/dashboard.png)
+
+*Static preview with no country selected, assembled from Tableau captures. Text spacing can look slightly different in Tableau.*
 
 - **Interactive dashboard:** Available through the downloadable Tableau packaged workbook below. Online publication to Tableau Public is currently deferred.
 - **Workbook:** [`tableau/Acinetobacter_AMR_Surveillance.twbx`](tableau/Acinetobacter_AMR_Surveillance.twbx) (packaged with its data, opens in Tableau Desktop or the free Tableau Public app)
@@ -114,16 +116,16 @@ Size: 1400 × 2300 px. Five KPI cards and eight charts:
 | Top 10 AMR Genes (bar) | Which determinants are common? | Re-ranks for the selected country |
 | Global Carbapenemase Distribution (map) | How does positivity vary by country? | Countries with ≥100 isolates |
 | Carbapenemase Profile (donut) | Which families dominate? | Denominator = all isolates |
-| Core AMR Genes vs Resistance (scatter + trend line) | Do more genes mean more resistance? | AST subset, n = 1,230 |
+| Core AMR Genes vs Resistance (scatter + trend line) | Is gene count associated with resistance? | AST subset, n = 1,230 |
 | Core AMR Genes by Species Group (box plot) | Does gene burden differ by species? | Outliers beyond 1.5 × IQR |
 
-**Interaction:** click a country on the map or the country bar chart to filter the KPIs and other charts, and click again to clear.
+**Interaction:** click a country on the map or the country bar chart to filter the KPIs and other charts, and click again to clear. There are no drop-down filters or date sliders. Click-testing in Tableau is listed as a manual check in [`docs/tableau_guide.md`](docs/tableau_guide.md).
 
 ## Main findings
 
 - **Carbapenemase genes are very common among submitted isolates.** 81.8% of isolates with a definite call carry one. OXA-23-like is by far the most common family: it is the sole family in 37,377 isolates and is present in 40,882 isolates overall.
 - **The positive share rises over time**, from 30.7% of isolates collected in 2005 to 91.1% in 2025. This may partly reflect which isolates laboratories chose to sequence.
-- **Countries differ widely**, from 14.9% (Japan) to over 96% (Vietnam, Greece, Nepal, Serbia) among countries with at least 100 isolates.
+- **Countries differ widely**, from 14.9% (Japan) to over 96% (Vietnam, Greece, Nepal, Latvia, Serbia) among countries with at least 100 isolates.
 - ***A. baumannii* carries far more core AMR genes** (median 14) than the other species (median 2–3).
 - **Gene burden tracks phenotype, but only partly.** Each additional core gene is associated with about 3.6 percentage points more resistant antibiotics (R² = 0.317). In the AST subset, 75.1% of carbapenemase-positive isolates were imipenem-resistant, compared with 6.0% of negative isolates.
 
@@ -146,6 +148,7 @@ A short technical report is in [`reports/scientific_report.pdf`](reports/scienti
 Acinetobacter-AMR-Surveillance/
 ├── README.md
 ├── CITATION.cff
+├── LICENSE
 ├── requirements.txt
 ├── scripts/
 │   ├── clean_acinetobacter.py   raw TSV -> 3 clean tables + QC report
@@ -214,4 +217,4 @@ If you use this work, please cite it using [`CITATION.cff`](CITATION.cff). Pleas
 
 **Pathan Abu Hurairah Rahman**
 Bioinformatics and data analytics · Liverpool, United Kingdom
-[GitHub](https://github.com/Abu1997-Pathan) · [LinkedIn](https://www.linkedin.com/in/pathan-abuhurairah-rahman-1997-khan)
+[GitHub](https://github.com/abuhurairahkhan1997-wq) · [LinkedIn](https://www.linkedin.com/in/pathan-abuhurairah-rahman-1997-khan)
